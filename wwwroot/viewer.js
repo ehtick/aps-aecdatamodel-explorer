@@ -17,7 +17,7 @@ async function getAccessToken(callback) {
 
 export function initViewer(container) {
   return new Promise(function (resolve, reject) {
-    Autodesk.Viewing.Initializer({ getAccessToken }, async function () {
+    Autodesk.Viewing.Initializer({ env: "AutodeskStaging2", api: "derivativeV2", getAccessToken }, async function () {
       const config = {
         extensions: [
           'AECDMFilterExtension',
