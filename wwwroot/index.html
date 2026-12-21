@@ -18,7 +18,7 @@
       height: calc(100vh - 3em);
     }
   </style>
-  <link rel="stylesheet" href="https://developer-stg.api.autodesk.com/modelderivative/v2/viewers/7.*/style.css">
+  <link rel="stylesheet" href="https://developer.api.autodesk.com/modelderivative/v2/viewers/7.*/style.css">
   <link rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.0.0-alpha1/css/bootstrap.min.css" />
   <link rel="stylesheet" href="main.css" />
@@ -257,7 +257,7 @@ query GetElementsFromCategory($elementGroupId: ID!, $propertyFilter: String!) {
       const { headers = {} } = opts;
       const region = document.getElementById("region").value;
       return fetch(
-        "https://developer-stg.api.autodesk.com/aec/graphql",
+        "https://developer.api.autodesk.com/aec/graphql",
         {
           method: "post",
           headers: {
@@ -299,7 +299,7 @@ query GetElementsFromCategory($elementGroupId: ID!, $propertyFilter: String!) {
       document.getElementById('graphiql'),
     );
   </script>
-  <script src="https://developer-stg.api.autodesk.com/modelderivative/v2/viewers/7.*/viewer3D.js"></script>
+  <script src="https://developer.api.autodesk.com/modelderivative/v2/viewers/7.*/viewer3D.js"></script>
   <!-- Sweetalert2 to handle notifications -->
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </body>

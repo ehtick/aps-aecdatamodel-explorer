@@ -534,6 +534,3 @@ FodyWeavers.xsd
 # JetBrains Rider
 *.sln.iml
 appsettings*.json
-
-# Local settings with credentials
-appsettings.Development.json

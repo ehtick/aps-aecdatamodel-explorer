@@ -31,7 +31,6 @@ public partial class APSService
 		_callbackUri = callbackUri;
 		SDKManager sdkManager = SdkManagerBuilder
 						.Create()
-						.Add(new ApsConfiguration(AdskEnvironment.Stg)) // staging: developer-stg.api.autodesk.com
 						.Build();
 
 		_authClient = new AuthenticationClient(sdkManager);
